@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.c -text whitespace=cr-at-eol
+*.h -text whitespace=cr-at-eol
+*.jpg binary
+*.mp4 binary

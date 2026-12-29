@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+  <SchemaVersion>1.1</SchemaVersion>
+  <Header>ASTRA V6A</Header>
+  <Targets><Target>
+    <TargetName>ASTRA</TargetName>
+    <ToolsetNumber>0x0</ToolsetNumber><ToolsetName>MCS-51</ToolsetName>
+    <TargetOption>
+      <TargetCommonOption>
+        <Device>STC89C52RC</Device><Vendor>STC</Vendor>
+        <Cpu>IRAM(0-0xFF) IROM(0-0x1FFF) CLOCK(11059200)</Cpu>
+        <RegisterFile>REG52.H</RegisterFile>
+        <OutputDirectory>.\Objects\</OutputDirectory><OutputName>ASTRA</OutputName>
+        <CreateExecutable>1</CreateExecutable><CreateHexFile>1</CreateHexFile>
+        <DebugInformation>1</DebugInformation><ListingPath>.\Listings\</ListingPath>
+      </TargetCommonOption>
+      <Target51>
+        <Target51Misc><MemoryModel>0</MemoryModel><RomSize>2</RomSize></Target51Misc>
+        <C51><IntegerPromotion>1</IntegerPromotion><UseInterruptVector>1</UseInterruptVector>
+          <Optimize>11</Optimize><SizeSpeed>0</SizeSpeed><WarningLevel>2</WarningLevel><ObjectExtend>1</ObjectExtend>
+        <VariousControls><MiscControls>OPTIMIZE(11,SIZE)</MiscControls></VariousControls></C51>
+        <Lx51><UseMemoryFromTarget>0</UseMemoryFromTarget></Lx51>
+      </Target51>
+    </TargetOption>
+    <Groups><Group><GroupName>Firmware</GroupName><Files>
+      <File><FileName>main.c</FileName><FileType>1</FileType><FilePath>.\main.c</FilePath></File>
+      <File><FileName>nec.c</FileName><FileType>1</FileType><FilePath>.\nec.c</FilePath></File>
+      <File><FileName>control.c</FileName><FileType>1</FileType><FilePath>.\control.c</FilePath></File>
+      <File><FileName>config.h</FileName><FileType>5</FileType><FilePath>.\config.h</FilePath></File>
+      <File><FileName>control.h</FileName><FileType>5</FileType><FilePath>.\control.h</FilePath></File>
+      <File><FileName>nec.h</FileName><FileType>5</FileType><FilePath>.\nec.h</FilePath></File>
+    </Files></Group></Groups>
+  </Target></Targets>
+</Project>
